@@ -1,0 +1,11 @@
+# Backup files
+*.bak
+*~
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# LibreCAD lock files
+*.lck
