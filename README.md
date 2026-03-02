@@ -2,6 +2,8 @@
 
 ## 14-Storey Commercial Building - Architectural Plan
 
+- **Name:** Ian Chege
+- **Reg. No:** BSCCS/2024/32935
 - **Course:** BIT 4102 / Computer Graphics
 - **Assessment:** Continuous Assessment Test (CAT) - Practical (30 Marks)
 - **Software Used:** AutoCAD
